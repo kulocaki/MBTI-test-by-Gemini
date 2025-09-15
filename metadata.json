@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Gemini MBTI Personality Test",
+  "description": "A simple web application that uses the Gemini API to determine your MBTI personality type based on a short quiz. Discover your strengths and get career suggestions.",
+  "requestFramePermissions": []
+}
